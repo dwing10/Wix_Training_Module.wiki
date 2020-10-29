@@ -18,6 +18,7 @@ that is tied to persistence, and use an external API.
 * The student will demonstrate how to make a call to an external API through backend/frontend code.
 
 # Demonstration
+[click here for the Google docs version](https://docs.google.com/viewerng/viewer?url=https://trello-attachments.s3.amazonaws.com/5f7ec3487b5284394d7a98f4/5f9855dc7c7e1652dfab25f6/d4118174786a73474de83828b7df243b/Wix_Demonstration.docx)
 
 ## What is Wix?
 
