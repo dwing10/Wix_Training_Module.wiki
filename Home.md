@@ -118,9 +118,9 @@ Data.
 3. Hover over “Backend” and click on the plus sign to add a new code file.
 4. Select JSW New Web Module and name it “Weather.”
 5. Delete the starter code in Weather.jsw.
-6. Import the API using wix-fetch (click here to view code).
+6. Import the API using wix-fetch.
 7. Create an export function that excepts city as a parameter and has two variables const url
-and const key (click here to view code).
+and const key [(click here to view code)](https://github.com/dwing10/Wix_Training_Module/blob/master/WixTraingingModule/Weather.js).
 8. Create a new page called “Weather Services.”
 9. Add an input box, text box, and button to the Weather Services page.
 10. Select the input text box and change the id to userInput (you can change the id in the
