@@ -1,5 +1,3 @@
-# Wix Training Module
-
 ## Overview
 
 **Technology Used:** Wix
@@ -131,6 +129,6 @@ the Weather Services frontend code.
 13. Select the button and add a button click method (you can do this quickly by finding the
 OnClick() method under event handlers on the right hand side of the code editor).
 14. Add a method that fills the results text box with temperature information from the
-OpenWeather API (Click here to view code).
+OpenWeather API [(click here to view code)](https://github.com/dwing10/Wix_Training_Module/blob/master/WixTraingingModule/FrontEndCode.js).
 15. Test the page by clicking on preview.
 16. Enter a city name and view the results.
