@@ -1,4 +1,4 @@
-## Overview
+# Overview
 
 **Technology Used:** Wix
 
@@ -10,25 +10,25 @@ instructor as he/she demonstrates how to use the Wix editor. Once the demonstrat
 concluded students will then demonstrate how to add HTML elements to a page, create a form
 that is tied to persistence, and use an external API.
 
-## Learning Objectives
+# Learning Objectives
 
 * The student will demonstrate adding and editing HTML elements using the Wix editor.
 * The student will demonstrate how to create a form and link it to a dataset using Wix’s
 * built in database.
 * The student will demonstrate how to make a call to an external API through backend/frontend code.
 
-## Demonstration
+# Demonstration
 
-### What is Wix?
+## What is Wix?
 
 Wix is a content management system that allows users to create HTML5 websites through the
 use of drag and drop features.
 
-### Getting Started
+## Getting Started
 
 To begin using Wix, simply go to [Wix.com](https://www.wix.com/) and create a free Wix account.
 
-### Creating a New Site From Your Dashboard
+## Creating a New Site From Your Dashboard
 
 1. Click on “My Sites” on the navigation bar.
 1. Click “Create New Site.”
@@ -39,7 +39,7 @@ in the upper right).
 
 Wix will generate your site and load you into the editor.
 
-### Navigating the Editor
+## Navigating the Editor
 
 Tools to edit your site can be found on the left-hand side of the editor. The tools include the
 following:
@@ -52,7 +52,7 @@ following:
 * Bookings (allows users to book and pay for your services)
 * Content Manager (access persistence for you site)
 
-### Dev Mode
+## Dev Mode
 
 Developer Mode (Dev Mode) gives you additional functionality for editing your site. Once Dev
 Mode is activated, you will be able to add/edit backend and frontend code and add packages
@@ -60,9 +60,10 @@ Mode is activated, you will be able to add/edit backend and frontend code and ad
 
 To enable Dev Mode simply click on Dev Mode located on the navigation bar.
 
-### Use Wix Content Manager to add persistence to your site
+## Use Wix Content Manager to add persistence to your site
 
-**Create a Collection**
+### Create a Collection
+
 1. Click on the Content Manger tool (last option in the tools menu).
 2. Click “Create New Collection.”
 3. Enter a name for your collection.
@@ -78,7 +79,7 @@ To enable Dev Mode simply click on Dev Mode located on the navigation bar.
 9. Add columns for Name, Email, and PhoneNumber.
 10. Close the Content Manager.
 
-**Connect to Your Collection**
+### Connect to Your Collection
 
 1. Add a new page to your site titled “Forms” by navigating to the “Site Menu” tool (first option) and
 selecting the “+ Add Page” button.
@@ -109,7 +110,7 @@ just entered).
 For this demonstration we will be using the [OpenWeatherMap](https://openweathermap.org/) API. Subscribe to Current Weather
 Data.
 
-**Create Backend Code**
+### Create Backend Code
 
 1. Ensure Dev Mode is turned on.
 2. On the left-hand side click on the curly braces to open up your code files.
